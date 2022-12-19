@@ -30,5 +30,5 @@ Q.1--= question and answer:
 
 **1.2:Basic survey and requirement**
 
-|Si.no|observation from surveys|requirement|
+|Si.no|observation from surveys|requirements|
 |-----|--------------------------|-----------|
