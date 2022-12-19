@@ -48,13 +48,15 @@ Q.1--= question and answer:
 
 |SI.No.| Objectives |
 |------|------------|
-| 01.  | Crowd at festivities and rallies |
+| 01.  | System should be manage crowd at festivities and rallies |
 | 02.  | People of all age groups |
-| 03.  | Budget friendly system   |
-| 04.  | Automatic barriers system |
+| 03.  | System should be Budget friendly |
+| 04.  | System should be automatic barriers with sensors |
 | 05.  | Alarm notation from the system |
 
 ##problem definition version 1.1:
+
+Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should able to an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. 
 
 
 
@@ -68,5 +70,7 @@ Q.1--= question and answer:
 | 02.  | Cost of the system should be minimum 5000 |
 
 ##problem definition version 1.2:
+
+Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should be an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd around 2000, and cost of the system should be minimum 5000.
 
 
