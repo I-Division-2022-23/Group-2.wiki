@@ -12,8 +12,8 @@ Welcome to the Group-2 wiki
 Q.1--= question and answer:
 |SI|questions|answers|objectives/constructs/functions|
 |--|---------|-------|--------------------------------|
-|01|what type of crowd should the system handle?|crowd at festives and rallies|objective|
-|02|what could be the size of crowd?|around 2000|construct|
+|01|what type of crowd should the system handle?|crowd at festivities and rallies|objective|
+|02|what could be the size of crowd?|around 2000|constraint|
 |03|Any particular age that visits the most? |no,people of all age groups visit here|objective|
 |04|System should manage the crowd or detect the crowd|detect the crowd|function|
 |05|can we add thermal cameras for detention|yes, but make it budget friend ly|objective|
@@ -25,10 +25,48 @@ Q.1--= question and answer:
 |11|adding GPS tracking is a good idea|yes,now a day it is helpful|function|
 |12|anything else the app should include|Gifting options for the crowd when they exit will work great|function|
 |13|what the central idea of maintenance of the crowd|controlled by barricades|function|
-|14|what will cost to make this machine|minimum 5000|construt|
+|14|what will cost to make this machine|minimum 5000|constraint|
 |15|send an alarm if someone tried to break into the system|yes|objective|
 
 **1.2:Basic survey and requirement**
 
 |Si.no|observation from surveys|requirements|
 |-----|--------------------------|-----------|
+
+
+
+
+
+
+
+
+
+
+
+
+**1.3:Identifying client's objectives**
+
+|SI.No.| Objectives |
+|------|------------|
+| 01.  | Crowd at festivities and rallies |
+| 02.  | People of all age groups |
+| 03.  | Budget friendly system   |
+| 04.  | Automatic barriers system |
+| 05.  | Alarm notation from the system |
+
+##problem definition version 1.1:
+
+
+
+
+
+**1.4:Identify Constraints:
+
+|SI.No.| Constraints |
+|------|-------------|
+| 01.  | Size of crowd around 2000 |
+| 02.  | Cost of the system should be minimum 5000 |
+
+##problem definition version 1.2:
+
+
