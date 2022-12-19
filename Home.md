@@ -8,6 +8,7 @@
 
 
 ### Q.1.1 Question and Answer:
+     TABLE 1:QUESTIONS AND ANSWERS
 |SI| Questions| Answers| Objectives/constructs/functions|
 |--|---------|-------|--------------------------------|
 |01|What type of crowd should the system handle?|crowd at festivities and rallies|objective|
@@ -23,6 +24,7 @@
 |11|Send an alarm if someone tried to break into the system|yes|objective|
 
 ## **1.2:Basic Survey and Requirement**
+     TABLE 2: OBSERVATION FROM SURVEY
 
 |Sl.no| Observation from surveys| Requirements|
 |-----|--------------------------|-----------|
@@ -33,6 +35,7 @@
 
 
 ## **1.3:Identifying client's objectives**
+     TABLE 3:IDENTIFIED OBJECTIVES
 
 |SI.No.| Objectives |
 |------|------------|
@@ -51,7 +54,8 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 
 
 ## 1.4:Identify Constraints:
-
+           TABLE 4: IDENTIFIED CONSTRAINTS
+  
 |SI.No.| Constraints |
 |------|-------------|
 | 01.  | Size of crowd around 2000 |
@@ -63,6 +67,8 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 
 
 ## 1.5 ESATBLISH FUNCTIONS
+
+               TABLE 5: IDENTIFIED FUNCTIONS
 
 |Sl No| Functions|
 |-----|----------|
