@@ -1,13 +1,13 @@
 # 1.**PROBLEM DEFINATION**:-
 
-## **NEED STATEMENT:**
+## **NEED STATEMENT:-**
 
-   ### **Smart Crowd Control System**    
+   ### **:Smart Crowd Control System:**    
 
   _Private security agency situated in belgaum is in need of an automatic crowd control system, which will eliminate human interference thereby avoiding possible stampedes during any festivals and rallies._
 
 
-### Q.1.1 Question and Answer:
+### Q.1.1 Question and Answer:-
      TABLE 1:QUESTIONS AND ANSWERS
 |SI| Questions| Answers| Objectives/constructs/functions|
 |--|---------|-------|--------------------------------|
