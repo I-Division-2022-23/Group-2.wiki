@@ -16,7 +16,16 @@
 |11.|repeat the process|
  
 
+## 2.2 Function Tree
 
+<img scr ="https://user-images.githubusercontent.com/120311231/209700257-6e83d130-927e-4319-a7c8-75b2787df7d6.jpg?raw=true" width="500">
+
+
+
+
+## 2.3 Functional clustering
+
+<img scr ="https://user-images.githubusercontent.com/120311231/209700068-cf716d87-d957-4ec0-aed2-b067025308cb.jpg?raw=true" width="200">
 
 
 
