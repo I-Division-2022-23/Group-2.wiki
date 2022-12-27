@@ -15,11 +15,15 @@
 |10.|barricade opens for the crowd to move out| 
 |11.|repeat the process|
  
-FUNCTION TREE:-
+## 2.2 Function Tree
+
+![Untitled 3](https://user-images.githubusercontent.com/120311231/209699001-7eb4d62f-fc57-4541-b2fe-e188b86a96db.png)
 
 
 
+## 2.3 Functional clustering
 
+![Untitled 2](https://user-images.githubusercontent.com/120311231/209699110-13b46050-b0cb-4592-898c-320c0281b118.png)
 
 
 
