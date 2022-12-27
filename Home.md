@@ -43,11 +43,11 @@
 | 02.  | People of all age groups |
 | 03.  | System should be Budget friendly |
 | 04.  | System should be automatic barriers with sensors |
-| 05.  | Alarm notation from the system |
+| 05.  | IR sensors for crowd detection |
 
 ### Problem definition version 1.1:
 
-_Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should able to an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system._
+_Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should able to an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be containing IR sensors for crowd detection._
 
 
 
@@ -58,12 +58,13 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
   
 |SI.No.| Constraints |
 |------|-------------|
-| 01.  | Size of crowd around 2000 |
+| 01.  | Size of crowd around 500-1000 |
 | 02.  | Cost of the system should be minimum 5000 |
+| 03.  | 5-10 peoples should move in on the belt at a time|
 
 ### Problem definition version 1.2:
 
-_Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should be an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000._
+_Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000, and the 5-10 peoples should move in on the belt at a time. 
 
 
 ## 1.5 ESATBLISH FUNCTIONS
