@@ -26,7 +26,10 @@
 
 <img src ="https://user-images.githubusercontent.com/120311231/209705275-a2ffe07b-d015-47e9-970a-6457eb37976c.jpg?raw=true" width="500">
 
-
+## 2.4 Sub Systems Identified
+1. Automatic barrier unit
+1. Crowd handling unit
+1. Indication unit
 
 
 # Establishing Means- Morphological chart:
@@ -52,7 +55,7 @@ CONCEPT DESIGN:-
 
 {Concept 1.}
 
-![IMG_20221227_223012](https://user-images.githubusercontent.com/120098563/209703998-94a3abfc-e02e-49e3-a572-e6564459a5a9.jpg)
+<img src ="https://user-images.githubusercontent.com/120098563/209703998-94a3abfc-e02e-49e3-a572-e6564459a5a9.jpg?raw=true" width="500">
 
 
 
