@@ -18,14 +18,18 @@
 
 ## 2.2 Function Tree
 
-<img src ="https://user-images.githubusercontent.com/120311231/209699801-e6dc0fec-9cf9-49f8-b7b8-47318678d77f.jpg?raw=true" width="500">
-
+<img src ="https://user-images.githubusercontent.com/120311231/209704339-ef6474eb-335a-4d62-83e5-2d530eb64624.jpg?raw=true" width="500">
 
 
 ## 2.3 Functional clustering
 
 <img src ="https://user-images.githubusercontent.com/120311231/209701095-d13d886b-704f-4013-9c36-cd81b6bff33e.png?raw=true" width="500">
 
+
+## 2.4 Sub Systems Identified
+1. Automatic Barrier System
+1. Crowd Handling Unit
+1. Indications
 
 
 
