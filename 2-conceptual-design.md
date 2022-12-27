@@ -18,8 +18,7 @@
 
 ## 2.2 Function Tree
 
-<img src ="https://user-images.githubusercontent.com/120311231/209699801-e6dc0fec-9cf9-49f8-b7b8-47318678d77f.jpg?raw=true" width="500">
-
+<img src ="https://user-images.githubusercontent.com/120311231/209705940-85fe2f88-246a-4172-987d-d75aad5d4771.jpg?raw=true" width="500">
 
 
 ## 2.3 Functional clustering
