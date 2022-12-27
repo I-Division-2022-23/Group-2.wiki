@@ -11,17 +11,16 @@
      TABLE 1:QUESTIONS AND ANSWERS
 |SI| Questions| Answers| Objectives/constructs/functions|
 |--|---------|-------|--------------------------------|
-|01|What type of crowd should the system handle?|crowd at festivities and rallies|objective|
+|01|What type of crowd should the system handle?|crowd at festivities and rallies |objective|
 |02|What could be the size of crowd?|around 2000|constraint|
-|03|Any particular age that visits the most? |no,people of all age groups visit here|objective|
-|04|System should manage the crowd or detect the crowd|detect the crowd|function|
-|05|Can we add thermal cameras for detention|yes, but make it budget friend ly|objective|
-|06|You need a app to monitor data for your crowd visiting here|yes,that could help us|function|
-|07|Can we add automatic barriers to manage crowd|yes|objective|
-|08|Can we add LED signs|yes,it work well for parking areas as well as festival ground|function|
-|09|Anything else the app should include|Gifting options for the crowd when they exit will work great|function|
-|10|What will cost to make this machine|minimum 5000|constraint|
-|11|Send an alarm if someone tried to break into the system|yes|objective|
+|03|Any particular age that visits the most? |no, people of all age groups visit here |objective|
+|04|System should manage the crowd or detect the crowd| detect avoid possible stampedes of crowd |function|
+|05|Can we add IR sensor for detention |yes |objective|
+|06|You need a app to monitor data for your crowd visiting here| NO |objective|
+|07|Can we add automatic barriers to manage crowd |yes| objective|
+|08|How long should the barrier be open for crowd |It should wait for some time so that the crowd could move then repeat it |function|
+|09|Normal path should me made or some automatic conveyor belt |yes include automatic conveyor belt or the crowd |function|
+|10|What will cost to make this system |minimum 5000|constraint|
 
 ## **1.2:Basic Survey and Requirement**
      TABLE 2: OBSERVATION FROM SURVEY
