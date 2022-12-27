@@ -13,7 +13,9 @@
 |7.|crowd moves to the other end|
 |8.|IR sensors detects the crowd|
 |9.|sends the input to Arduino board|
-|10.|barricade opens for the crowd to move out|  
+|10.|barricade opens for the crowd to move out| 
+|11.|repeat the process|
+ 
 
 
 
