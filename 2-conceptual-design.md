@@ -24,7 +24,7 @@
 
 ## 2.3 Functional clustering
 
-![Untitled 2](https://user-images.githubusercontent.com/120311231/209701095-d13d886b-704f-4013-9c36-cd81b6bff33e.png)
+<img src ="https://user-images.githubusercontent.com/120311231/209701095-d13d886b-704f-4013-9c36-cd81b6bff33e.png?raw=true" width="500">
 
 
 
