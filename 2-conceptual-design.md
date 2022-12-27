@@ -62,12 +62,12 @@
 CONCEPT DESIGN:-
 
 
-Concept 1.
+{Concept 1.}
 
 ![IMG_20221227_223012](https://user-images.githubusercontent.com/120098563/209703998-94a3abfc-e02e-49e3-a572-e6564459a5a9.jpg)
 
 
 
-Concept 2.
+{Concept 2.}
 
 
