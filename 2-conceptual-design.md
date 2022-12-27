@@ -1,6 +1,7 @@
 # 2.Conceptual Design and Product Architecture
 
 ## 2.1 Establishing Functions
+
 |Sl.No|Functions|
 |-----|---------|
 |1.|Automatic barrier opens for the crowd|
@@ -8,12 +9,12 @@
 |3.|IR sensors detect the crowd coming in|
 |4.|Sends input to Arduino|
 |5.|Then the motor starts(of conveyor belt)|
-|6.|conveyor belt starts|
-|7.|crowd moves to the other end|
+|6.|Conveyor belt starts|
+|7.|Crowd moves to the other end|
 |8.|IR sensors detects the crowd|
-|9.|sends the input to Arduino board|
-|10.|barricade opens for the crowd to move out| 
-|11.|repeat the process|
+|9.|Sends the input to Arduino board|
+|10.|Barricade opens for the crowd to move out| 
+|11.|Repeat the process|
  
 
 ## 2.2 Function Tree
@@ -26,12 +27,14 @@
 <img src ="https://user-images.githubusercontent.com/120311231/209705275-a2ffe07b-d015-47e9-970a-6457eb37976c.jpg?raw=true" width="500">
 
 ## 2.4 Sub Systems Identified
+
 1. Automatic barrier unit
 1. Crowd handling unit
 1. Indication unit
 
 
-# Establishing Means- Morphological chart:
+## 2.5Establishing Means- Morphological chart:
+
 |#.|Functions|Mean1|Mean2|Mean3|Mean4|
 |--|---------|-----|-----|-----|-----|
 | 1.| Motors |Dc motor 12v <img src="https://user-images.githubusercontent.com/120644366/209695499-e8f65451-958d-4b6c-9180-266908ff7729.png" width="200"> |Dc motor 3v <img src="https://user-images.githubusercontent.com/120644366/209696367-c8e65fb4-7964-401e-b6f6-e1ee818c097a.png" width="200"> |Stepper motor <img src="https://user-images.githubusercontent.com/120644366/209696684-6e0126f4-f066-4f05-9c52-14afd4b0dffb.png" width="200"> |Servo motor <img src="https://user-images.githubusercontent.com/120644366/209697243-b4d073c3-a5ba-440e-bc61-df7f2aedcbe0.png" width="200">
@@ -41,23 +44,23 @@
 |5.|converyor belt|![rubber-conveyor-belt](https://user-images.githubusercontent.com/120098563/209704605-47ff8e0b-84cd-4d7f-96b0-14d2e70213b4.jpg)rubber converyor belt|![flat-belt-conveyor-500x500](https://user-images.githubusercontent.com/120098563/209704629-3b4c0698-85e7-4caf-93f3-5e1dd429c780.png)flat converyor belt|![great-resignation](https://user-images.githubusercontent.com/120098563/209704671-cd64ec77-feb2-4c2d-813a-b33f94eb414f.jpg)traffic converyor belt|![d-white-people-conveyor-belt-renderer-image-search-job-concept-isolated-background-84992826](https://user-images.githubusercontent.com/120098563/209704690-a6b32978-4fdc-4784-b8c0-e8e29577f531.jpg)converyor belt|
 
 
+## 2.6 Concept Generation
 
-
-
-
-
-
-
-
-CONCEPT DESIGN:-
-
-
-{Concept 1.}
+### 2.6.1 Concept 1
 
 <img src ="https://user-images.githubusercontent.com/120098563/209703998-94a3abfc-e02e-49e3-a572-e6564459a5a9.jpg?raw=true" width="500">
 
+### 2.6.2 Concept 2
 
 
-{Concept 2.}
+
+### 2.6.3 Concept 3
+
+<img src ="https://user-images.githubusercontent.com/120311231/209708966-6a6fb5e9-6ca9-45d0-85ad-2ef92c4db867.jpg?raw=true" width="300">
+
+### 2.6.4 Concpet 4
+
+<img src ="https://user-images.githubusercontent.com/120311231/209709170-f802cbe9-61b1-41d0-b3fd-c8988d1931ec.jpg?raw=true" width="300">
+
 
 
