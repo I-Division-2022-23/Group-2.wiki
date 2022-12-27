@@ -16,8 +16,6 @@
 |11.|repeat the process|
  
 
-## 2.2 Function Tree
-![Untitled](https://user-images.githubusercontent.com/120311231/209697596-1bc3ebd3-a747-49af-8079-48056244fc4f.png)
 
 
 
@@ -42,5 +40,19 @@
 |3.| barriers|![stock-photo-automatic-barrier-gate-security-system-for-building-and-car-entrance-vehicle-barrier-1757137979](https://user-images.githubusercontent.com/120098563/209694916-3bb29914-b0c0-4ac3-9cdc-f9dad4491625.jpg)automatic barrier gate|![traffic-barriers-500x500](https://user-images.githubusercontent.com/120098563/209694977-77bbf693-2e5e-42dd-bfde-ae99f769a938.jpg)traffic barrier|![automatic_barrier](https://user-images.githubusercontent.com/120098563/209695007-197fea83-964d-4bed-b1a1-4c916b3390d0.jpg)automatic barrier|![bvb-security-product-mifram-001](https://user-images.githubusercontent.com/120098563/209695031-79ab7655-c46a-4c23-9655-1ac67217288a.jpg)bvb|
 |4.|converyor|![rubber-conveyor-belt-material](https://user-images.githubusercontent.com/120098563/209695960-c874f779-ba31-4e9d-96dd-4c49619b8a91.jpg)rubber converyor belt|![flat-belt-conveyor-500x500](https://user-images.githubusercontent.com/120098563/209696308-d7ff51e7-a6f4-4eca-81a6-6a45638b8de3.png)flat converyor belt|![d-white-people-conveyor-belt-renderer-image-search-job-concept-isolated-background-84992826](https://user-images.githubusercontent.com/120098563/209696128-c570d946-8b21-4447-aa8f-6747ba11c562.jpg)traffic converyor belt|![great-resignation](https://user-images.githubusercontent.com/120098563/209696185-cf31b59b-c57a-44f5-b3d9-d27b376cdc5c.jpg)convery belt|
 |5.|ir sensor|![71bg0H8pIiL _SL1500_ (1)](https://user-images.githubusercontent.com/120098563/209696965-f1567e94-a5ca-4f0a-9da0-626c5d2244af.jpg)sensor
-||||
 |6.|platform|||||
+
+
+
+CONCEPT GENERATION:-
+
+Concept 1:-
+![IMG_20221227_223012](https://user-images.githubusercontent.com/120098563/209698152-a89f6268-7724-4374-aa35-0d1cea727dcb.jpg)1.
+
+
+
+
+
+
+
+
