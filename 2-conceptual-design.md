@@ -15,6 +15,8 @@
 |10.|barricade opens for the crowd to move out| 
 |11.|repeat the process|
  
+FUNCTION TREE:-
+
 
 
 
@@ -49,10 +51,13 @@ CONCEPT GENERATION:-
 Concept 1:-
 ![IMG_20221227_223012](https://user-images.githubusercontent.com/120098563/209698152-a89f6268-7724-4374-aa35-0d1cea727dcb.jpg)1.
 
+Concept 2:-
 
 
 
 
+
+Concept 3:-
 
 
 
