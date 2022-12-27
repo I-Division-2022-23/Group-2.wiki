@@ -16,6 +16,8 @@
 |11.|repeat the process|
  
 
+## 2.2 Function Tree
+![Untitled](https://user-images.githubusercontent.com/120311231/209697596-1bc3ebd3-a747-49af-8079-48056244fc4f.png)
 
 
 
