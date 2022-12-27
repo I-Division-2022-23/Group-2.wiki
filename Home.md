@@ -20,7 +20,8 @@
 |07|Can we add automatic barriers to manage crowd |yes| objective|
 |08|How long should the barrier be open for crowd |It should wait for some time so that the crowd could move then repeat it |function|
 |09|Normal path should me made or some automatic conveyor belt |yes include automatic conveyor belt or the crowd |function|
-|10|What will cost to make this system |minimum 5000|constraint|
+|10|How many people should move in on the belt|500 to 1000|constraint|
+|11|What will cost to make this system |minimum 5000|constraint|
 
 ## **1.2:Basic Survey and Requirement**
      TABLE 2: OBSERVATION FROM SURVEY
