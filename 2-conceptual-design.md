@@ -50,8 +50,8 @@
 
 <img src ="https://user-images.githubusercontent.com/120098563/209703998-94a3abfc-e02e-49e3-a572-e6564459a5a9.jpg?raw=true" width="500">
 
-### 2.6.2 Concept 2
-
+### 2.6.2 Concept 2 
+<img src="https://user-images.githubusercontent.com/120644366/209824732-b2965623-27a6-43a0-9f56-f0380cc09200.jpg" Width="500">
 
 
 ### 2.6.3 Concept 3
