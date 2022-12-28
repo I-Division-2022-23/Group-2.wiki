@@ -30,8 +30,8 @@
 |Sl.no| Observation from surveys| Requirements|
 |-----|--------------------------|-----------|
 |1|Cost|System should be budget friendly as we need it in bulk quantity|
-|2|System efficiency| System should not crash and should monitor the data accurately|
-|3|Accurate detection of crowd| High resolution cameras should work to monitor the number of people visiting|
+|2|System efficiency| System should not crash and sensors should detect accurately|
+|3|Conveyor Belt| The belt should move with proper required speed|
 |4|Easy to operate| The system should be easy to work and understand for the crowd and management|
 
 
@@ -74,11 +74,10 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 
 |Sl No| Functions|
 |-----|----------|
-|1|Detect the crowd through high quality cameras|
-|2|Monitor the data through smart system|
-|3|automatic barriers, LED and Speakers|
-|4|Gifting options for the crowd after visiting the place|
+|1|Detect the crowd throug IR sensors|
+|2|Open/close automatic barricades|
+|3|Turn on Conveyor belt|
 
 ### Problem definition version 1.3:
  
-_Design an automatic crowd control system, it should be an automatic barriers with sensors system, it should be an alarm notations system, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000. The system should detect the crowd entry using high quality camera and analyse the data of the crowd then the system should break it down to simple data and this data should be used to manage the crowd. And other useful components such as automatic barriers, led, alarms and speakers should be used. At the end Proper gifting options should be made for visitors._ 
+Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000, and the 5-10 peoples should move in on the belt at a time. The system detects the crowd through IR sensors and then sends the message as input for Arduino to automatic barricade which allows the crowd to go in. As crowd enters the conveyor belt starts and takes the crowd on the other end. And hence lets the crowd to move safely in the festivals. 
