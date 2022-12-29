@@ -3,7 +3,7 @@
 
 ## **NEED STATEMENT:-**
 
-   ### **:Smart Crowd Control System:**    
+   ### **Smart Crowd Control System:**    
 
   _Private security agency situated in belgaum is in need of an automatic crowd control system, which will eliminate human interference thereby avoiding possible stampedes during any festivals and rallies._
 
@@ -74,10 +74,10 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 
 |Sl No| Functions|
 |-----|----------|
-|1|Detect the crowd throug IR sensors|
+|1|Detect the crowd through IR sensors|
 |2|Open/close automatic barricades|
 |3|Turn on Conveyor belt|
 
 ### Problem definition version 1.3:
  
-Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000, and the 5-10 peoples should move in on the belt at a time. The system detects the crowd through IR sensors and then sends the message as input for Arduino to automatic barricade which allows the crowd to go in. As crowd enters the conveyor belt starts and takes the crowd on the other end. And hence lets the crowd to move safely in the festivals. 
+Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be maximum 5000.The system detects the crowd through IR sensors and then sends the message as input for Arduino to automatic barricade which allows the crowd to go in. As crowd enters the conveyor belt starts and takes the crowd on the other end.The 5-10 peoples should move in on the belt at a time. hence lets the crowd to move safely in the festivals. 
