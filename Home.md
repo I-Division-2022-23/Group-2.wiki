@@ -5,7 +5,7 @@
 
    ### **Smart Crowd Control System:**    
 
-  _Private security agency situated in belgaum is in need of an automatic crowd control system, which will eliminate human interference thereby avoiding possible stampedes during any festivals and rallies._
+  _Private security agency situated in belgaum is in need of an automatic crowd control system, which will eliminate human interference thereby avoiding possible stampedes during any festivals._
 
 
 ### Q.1.1 Question and Answer:-
