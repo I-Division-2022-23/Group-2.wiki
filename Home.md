@@ -22,7 +22,7 @@
 |08|How long should the barrier be open for crowd |It should wait for some time so that the crowd could move then repeat it |function|
 |09|Normal path should me made or some automatic conveyor belt |yes include automatic conveyor belt or the crowd |function|
 |10|How many people should move in on the belt|5 to 10|constraint|
-|11|What will cost to make this system |maximum 5000|constraint|
+|11|What will cost to make this system |minimum 5000|constraint|
 
 ## **1.2:Basic Survey and Requirement**
      TABLE 2: OBSERVATION FROM SURVEY
@@ -60,12 +60,12 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 |SI.No.| Constraints |
 |------|-------------|
 | 01.  | Size of crowd around 500-1000 |
-| 02.  | Cost of the system should be maximum 5000 |
+| 02.  | Cost of the system should be minimum 5000 |
 | 03.  | 5-10 peoples should move in on the belt at a time|
 
 ### Problem definition version 1.2:
 
-_Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be maximum 5000, and the 5-10 peoples should move in on the belt at a time. 
+_Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000, and the 5-10 peoples should move in on the belt at a time. 
 
 
 ## 1.5 ESATBLISH FUNCTIONS
