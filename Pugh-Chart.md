@@ -1,4 +1,4 @@
-# PUGH CHART:-
+## PUGH CHART:-
 |Objectives |Weight |Concept 1|Concept 2|Concept 3|Concept 4|
 |-----------|-------|---------|---------|---------|---------|
 |Cost|5|-|datum|++|--|
