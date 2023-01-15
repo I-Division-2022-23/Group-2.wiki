@@ -8,7 +8,7 @@
   _Private security agency situated in belgaum is in need of an automatic crowd control system, which will eliminate human interference thereby avoiding possible stampedes during any festivals._
 
 
-### Q.1.1 Question and Answer:-
+### Q.1.1]Question and Answer:-
      TABLE 1:QUESTIONS AND ANSWERS
 |SI| Questions| Answers| Objectives/constructs/functions|
 |--|---------|-------|--------------------------------|
@@ -24,7 +24,7 @@
 |10|How many people should move in on the belt|5 to 10|constraint|
 |11|What will cost to make this system |minimum 5000|constraint|
 
-## **1.2:Basic Survey and Requirement**
+## **1.2]:Basic Survey and Requirement**
      TABLE 2: OBSERVATION FROM SURVEY
 
 |Sl.no| Observation from surveys| Requirements|
@@ -35,7 +35,7 @@
 |4|Easy to operate| The system should be easy to work and understand for the crowd and management|
 
 
-## **1.3:Identifying client's objectives**
+## **1.3]:Identifying client's objectives**
      TABLE 3:IDENTIFIED OBJECTIVES
 
 |SI.No.| Objectives |
@@ -54,7 +54,7 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 
 
 
-## 1.4:Identify Constraints:
+## 1.4]:Identify Constraints:
            TABLE 4: IDENTIFIED CONSTRAINTS
   
 |SI.No.| Constraints |
@@ -68,7 +68,7 @@ _Design an automatic crowd control system, it should be an automatic barriers wi
 _Design an automatic crowd control system, it should be an automatic barriers with sensors system, and it should be containing IR sensors for crowd detection, which is able to manage crowds at festivities and rallies of people of all age groups, it should be a budget friendly system. The size of crowd is around 2000, and cost of the system should be minimum 5000, and the 5-10 peoples should move in on the belt at a time. 
 
 
-## 1.5 ESATBLISH FUNCTIONS
+## 1.5]ESATBLISH FUNCTIONS
 
                TABLE 5: IDENTIFIED FUNCTIONS
 
