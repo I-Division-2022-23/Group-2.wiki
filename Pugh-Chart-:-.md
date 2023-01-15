@@ -1,2 +1,0 @@
-
-Pugh chart
