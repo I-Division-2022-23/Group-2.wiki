@@ -1,3 +1,0 @@
-[Interaction details](Interaction details)
-
-.
