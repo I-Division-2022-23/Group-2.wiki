@@ -62,9 +62,7 @@
 
 <img src ="https://user-images.githubusercontent.com/120311231/209708966-6a6fb5e9-6ca9-45d0-85ad-2ef92c4db867.jpg?raw=true" width="300">
 
-### 2.6.4 Concpet 4
 
-<img src ="https://user-images.githubusercontent.com/120311231/209709170-f802cbe9-61b1-41d0-b3fd-c8988d1931ec.jpg?raw=true" width="300">
 
 
 
